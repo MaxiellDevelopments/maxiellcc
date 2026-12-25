@@ -1,8 +1,8 @@
 {
- "version": "1.9",
- "notes": "PC Sağlık sayfasına okunabilen bütün sıcaklık ve voltaj değerleri eklendi.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.exe",
- "sha256": "67bea82b5965b4e5ce956c8da763ff5c923f3501a56cb330d91225f4920fee30",
- "size": 1544192,
- "sig": "f31Q/F0xHZ7QKPaIATJg+tANJMu6KZv3yKHcBx+XglR5z+jGYeek3LtmAW9k8UzyZMx8Ju6eEDxSiahIGfWpclcfd64XUlC1D1gt+5xZaC3SbbA4LXAkUS3AW0EiKLnjqYLu7WgTeG++HE1370T8Y4AX3hj+06a3UIFYfTqLpHp47YDpX5ILfKcopnwJKz1romFtcZ3SColtDVB4JlPYdmZurc+BRRjtKyoFHFwkm1Efhk8Obie/GyKKf0snbv+TQY5QxMEJvkzGeZAZIPCg/jRz7LpihdChy5j1oSD5WJ+49TXwZlrtrjlutK7EgY8RRWH/glVAp3wcARZTan3ec0KEBvlQhCpypTDLTNaKacmq9ZQu5ZmjJmO0/hUFzfoxaS8Fg9NhWyShuHJzzNaekQxknfe7w2MVIujTLG01cqbL0t/2wv/cMRkSW+75doTqVwRAsHPuCWNUVAIhTbv//Fs2Qz3ZlPDC4XQdJvlj7Bc2KOYeojvurPwytl0V1Xk/"
+ "version": "2.0.1",
+ "notes": "Sürüm adı 1.9.1 oldu, bundan sonra 1.9.2, 1.9.3 diye gidecek. Hatırlatıcı ve diğer her şey aynı.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_2.0.1.exe",
+ "sha256": "bff712160a2f90b547aff1bf7bf089fc9213c1f4acf32129bb8f9a21430f2851",
+ "size": 1559040,
+ "sig": "cG/T/lWsEa4n6XOe8nXP8ssfTiTVw3RCb867JwXw2d65tGnP1UwgMbc/LlxvjWIaGXQKynfsdw93vlEXCjCsRxtjtRoa3hxuOmG1oVp2zBxvL9OCjdpt3hnY0PjzbgAPcBrvYzr5wYqGeMCW3rqNg4ovJrnVFcd3mhyZQVtKOyzJ+ItCmprnYW7sO39knSnuqUVmDfI8jjOfGTbKKcOn6NyGfEMQiYt2lB5lQ6BEKC7huag9WF6L9s+ZSd7+wGAIg4lHhPxd89C9mLdEGvEfPWal7FyXzgXUUZHNN7+4MXHpDSj1SMvhRM2n+Eo6bIqb19nfRc3PLtcJVjiHRCShZRX+sIIKPuZFUcdFa3bi4Bn3lwECGdQj8wCELc7gMNE0e75kYTM2HxzE6d/aLUD5WQ8z0cP6n7sDKwxlLSE3aERyQVZStXkwDmQIxDjcdbTv0Ct5i+dT9cbMCqJTT2rhiNZjEXeiT1cmF8NkH96S2IhwPqpbQHoiXR21p9olnG4N"
 }
