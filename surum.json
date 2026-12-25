@@ -1,8 +1,8 @@
 {
- "version": "2.0",
- "notes": "Ana sayfadaki takvimde bir güne tıklayıp hatırlatıcı ekleyebilirsin: sesli, sessiz ya da sadece yazılı. Hatırlatıcı bölümü de açıldı.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_2.0.exe",
- "sha256": "797283d0b722e8d03a9e13989006c6645fe599425ddfaff588ca6e0cfc87cfe9",
- "size": 1559040,
- "sig": "H46HPBrm7l/315GkZpKyYAXu/nfqotFesiotDaMJ/zMBZZgTGQLb+KmNc3PNMIalL9mlb+qziJhGb9FEUc4Axs6DOysjeghg87c9W832ZW9ZZD9Y5OI7Up7azuFAKnfMyX5clU7BCyRZNVyw+OInbC7SnI7cKUzkoBRzSn7/Hfzqs0kZaZ557F3rVhB9eMIJ/5CBZsfYazHY2cXefu53l8QfnTg/0dTbrUCb6/6yVHBzLTdYXLFZDPSG7wodP7eADnzU+fqYHm3HjFNT+NKTKOWaUklRMQXh/ZMclll2W5z1ba0PKv42ivKCvLApUAhcr463ynXxXjOn10yQJzg1CdroEOgqoioYx/uOeV6aDUzg1/h0ix0hRa/xqAlVSuanZ1P+CXCYUUlU1ga1bx9FiL9P8NTYWX/H8tBYPAguK5hCrffj2XfFaoRjyzFjDhzumAYM0KmV0F0RNhueFk1hcBG0K1RFKRrdgR0O9vlNFGQ9XqXC8Q03sNrejqRIzcYs"
+ "version": "1.9",
+ "notes": "PC Sağlık sayfasına okunabilen bütün sıcaklık ve voltaj değerleri eklendi.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.exe",
+ "sha256": "67bea82b5965b4e5ce956c8da763ff5c923f3501a56cb330d91225f4920fee30",
+ "size": 1544192,
+ "sig": "f31Q/F0xHZ7QKPaIATJg+tANJMu6KZv3yKHcBx+XglR5z+jGYeek3LtmAW9k8UzyZMx8Ju6eEDxSiahIGfWpclcfd64XUlC1D1gt+5xZaC3SbbA4LXAkUS3AW0EiKLnjqYLu7WgTeG++HE1370T8Y4AX3hj+06a3UIFYfTqLpHp47YDpX5ILfKcopnwJKz1romFtcZ3SColtDVB4JlPYdmZurc+BRRjtKyoFHFwkm1Efhk8Obie/GyKKf0snbv+TQY5QxMEJvkzGeZAZIPCg/jRz7LpihdChy5j1oSD5WJ+49TXwZlrtrjlutK7EgY8RRWH/glVAp3wcARZTan3ec0KEBvlQhCpypTDLTNaKacmq9ZQu5ZmjJmO0/hUFzfoxaS8Fg9NhWyShuHJzzNaekQxknfe7w2MVIujTLG01cqbL0t/2wv/cMRkSW+75doTqVwRAsHPuCWNUVAIhTbv//Fs2Qz3ZlPDC4XQdJvlj7Bc2KOYeojvurPwytl0V1Xk/"
 }
