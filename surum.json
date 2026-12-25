@@ -1,8 +1,8 @@
 {
- "version": "2.0.1",
- "notes": "Sürüm adı 1.9.1 oldu, bundan sonra 1.9.2, 1.9.3 diye gidecek. Hatırlatıcı ve diğer her şey aynı.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_2.0.1.exe",
- "sha256": "bff712160a2f90b547aff1bf7bf089fc9213c1f4acf32129bb8f9a21430f2851",
- "size": 1559040,
- "sig": "cG/T/lWsEa4n6XOe8nXP8ssfTiTVw3RCb867JwXw2d65tGnP1UwgMbc/LlxvjWIaGXQKynfsdw93vlEXCjCsRxtjtRoa3hxuOmG1oVp2zBxvL9OCjdpt3hnY0PjzbgAPcBrvYzr5wYqGeMCW3rqNg4ovJrnVFcd3mhyZQVtKOyzJ+ItCmprnYW7sO39knSnuqUVmDfI8jjOfGTbKKcOn6NyGfEMQiYt2lB5lQ6BEKC7huag9WF6L9s+ZSd7+wGAIg4lHhPxd89C9mLdEGvEfPWal7FyXzgXUUZHNN7+4MXHpDSj1SMvhRM2n+Eo6bIqb19nfRc3PLtcJVjiHRCShZRX+sIIKPuZFUcdFa3bi4Bn3lwECGdQj8wCELc7gMNE0e75kYTM2HxzE6d/aLUD5WQ8z0cP6n7sDKwxlLSE3aERyQVZStXkwDmQIxDjcdbTv0Ct5i+dT9cbMCqJTT2rhiNZjEXeiT1cmF8NkH96S2IhwPqpbQHoiXR21p9olnG4N"
+ "version": "2.0.2",
+ "notes": "Sürüm adı 1.9.2. Otomatik günlük yedek ve geri yükleme, düzenlenebilir ana sayfa, küçük Spotify şeridi, koyu tarih ve saat kutuları, Hile Kaydı'nda video kesme ve ticket durumu.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_2.0.2.exe",
+ "sha256": "e238c7e7bb3d6c5a795da117bd4dc554788199590c12f16706a026faaf5399ed",
+ "size": 1610752,
+ "sig": "LhjnqM8QSvRY55y/D8++YDF2pIOmHDksfbFHWFF0tBHGktn/TmsegYnXAEdwO4Ntp01GwgsfAwQgmRPqGW95sdFT004DMRoO3ol5Ropgh/rytAUvwakai6mSy70IQTgPjOXteMmRw4IH0rxRuyqScJPE4AysGye9/upk48U3djjszMtdhgcc4KuoBNl0dbxAeWoi7XibDxFK3sBANep7HUvvyRctDa648IDVhW951cC/kYFSCfcQz7j8y4ItOzXD/gDRnddGG6D6qqQBsbq3J3jSIBhW8N8j8jKU7bE9WuVE+5aV80Z+LT0+GuEXvBusEVRUKEjlSGHipbuGunsHTnZavGjzPXqGolHM5u5w8WomLyZtOu8MVPjx9QC5eVHqJXD0lawobdJh4lu25zN9HNFtDSX4jgQ7k20vEbwO4NjwcpcvJb4oVnBVgoOLgzDUweQun9Yspm+Enq6LG47hFyn9IpogQXTTg44eLgS10OaMDuaZazgNp+s9NUIAZLOd"
 }
