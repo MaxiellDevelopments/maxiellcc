@@ -1,8 +1,8 @@
 {
- "version": "1.9.4",
- "notes": "Sağlık Durumum bölümü: adım, nabız, uyku, kilo, tansiyon, oksijen, antrenman programları, vücut ölçüleri, sağlık hatırlatıcıları, telefondan kayıt alma ve saatten canlı nabız.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.4.exe",
- "sha256": "bb2cdcc4777fe4d93500a12e6027a81de2f367e67a5de9cc81a89a18b71b855b",
- "size": 1757184,
- "sig": "DWsN1cioiZ+wnyKfQ6iY3zMaYxUGWqY0RhJ6gUPjMij1w0r2Z1xAjGK70/91N1RPl8WSwrXR0nvvKbldH/ZrezxZAusupENeAhlu9+Lq0ldKUS0fwuMf5PoFQu5GONqMndDs05om7ppLwyL/yM+xJEvKgrDoii6X0mTfHMXxnhq6PVBYvE40qPYkVyd5vKHuXW9Fp9RLTZ2eEFC69g63j7dM1CDZZ22aqAr1hsQpOhnkMuBcJInEXJBH9M2pH79rdqfrXVQZFjotVNUehSMWMZC62sQTE8hahTyBnT/RWvicbWfbJz27XuO3wxctxpCCmJQ8vAeTJOBMLzNHqlrA2zVLvEazCTYods9XZMvU20UJLnIhnn4DREB7ca8bH6+U9l/EDi/f5Bc/nLWwRXdpt+UF2C1c9vUskYjmp8lNY6meavuVcsfMwIMG2gkcDxMUzuWdIjTio8Zy8rvbgudy0IuGIbXBRMrS8NUY6reAo2ObN55G0WwLgg6dLJVCF5Tz"
+ "version": "1.9.5",
+ "notes": "Hatırlatıcı bölümünde programdaki bütün hatırlatıcılar tek listede: su, önemli günler, Genie, uyku, ilaç, spor, protein ve kendi eklediklerin. Her birinde aç/kapat düğmesi, üstte hepsini susturan ana düğme.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.5.exe",
+ "sha256": "be4c855776320b6871af40b99e8b8330e90e4a7edc4f5ec27ac70d2fd391d11f",
+ "size": 1769984,
+ "sig": "K5au7X31amxzDetfNKDzPk7o0XmokKBPwHJ9agZDuVfkYDhCE0y38LjeZijReBAyTOnJhxi1qNm2EeTEGXGvC5codcdTEbk15HLM8qSA44fPQpBHGezBuZ7Vp7tYaLhs8u7WrG7JpFde/5P6Jqo7ueGaUUFh6+hLpobcAOja97SlnUSFVLFfmfo0mrWP/1oCbluqUaqUAYEkrSnTs4J0NyIs6qQK9OWxrO4nNvFxLE4pcM2naWYsyKI+2imohNYoDCTGwDYOj1oAjx6J2bOqJBIA7pyMijSV9G6lhnKllHYT5IHAuzoyWh1qgWQ9D3fI8+KbxoNKEhASohqraZCYCmWuqjuNGEgvGkMdlS/vuLHZ0FkhIS+TIYp1r5hJyxdls+HRJH9iLT0FZHF2/md3U8mYDf9vhZXfopjBilr6jGqx6ByMG607CELCfsL/3nrBq/6fegZB2gjwsxMBVWgcTCGxLhoUP0cVcknZDzvb67ygvYOiUKFqXiFQCOeMplIG"
 }
