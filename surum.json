@@ -1,8 +1,8 @@
 {
- "version": "1.9.3",
- "notes": "Knight Online sekmeleri (Karakter, Genie, Pazar, GB), su takibi ve dolan vücut, Dizi ve Film bölümü, proje kategorileri, yeni arka plan renkleri, SS için yuvarlak imleç.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.3.exe",
- "sha256": "0831cb1d4d3717afbf63398b0f81229297784d11268ff8eec6d63b631875669e",
- "size": 1695232,
- "sig": "QYxqfFPFzW2gswbIN6hL7fMYbB+y9CxyKs6mwHXmDKBRgqcVdLQZomuEOPAimg6yus26gXgdppNVPtMtiUs1OV5S+MIufM+kMz+xcBzbCkbMIM8J+Y7QGsWpJTfSzkw73M9OkAkh9ESuafw48TmIQuqivhjuvFQO8sm3W5Lq6sVE+vVxRtrlpFWYMM961zOsczGJk740oLTK+bzSVfUx+mfEL5P+k3b+Kky8wPZEeWuWNnEgx9RBTUNtbKY1kIdQirdeMMHCLaXXgZwiVL7+1+GHp73yS42zz96ZkNsCr/xshf2bTjAtF8bwsDTozyWMR4e60mc9Zdz3SppdjlZjKp5SElI/8TSkvlI+Xe5PEzPmGF6LhU7LGKra5BtWJWqL3029+y76OkhrI5sV9QSjoqQYLF+9DXiLXiuxJ70n4EIaLhCGhEZWabF7Ikr8UVK/tiD4pd3RmB68h3Pikkn7xbPK/iiwd/G0hZ/01+JS4+LZRmShiLPJc6alyKIB9G2F"
+ "version": "1.9.4",
+ "notes": "Sağlık Durumum bölümü: adım, nabız, uyku, kilo, tansiyon, oksijen, antrenman programları, vücut ölçüleri, sağlık hatırlatıcıları, telefondan kayıt alma ve saatten canlı nabız.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.4.exe",
+ "sha256": "bb2cdcc4777fe4d93500a12e6027a81de2f367e67a5de9cc81a89a18b71b855b",
+ "size": 1757184,
+ "sig": "DWsN1cioiZ+wnyKfQ6iY3zMaYxUGWqY0RhJ6gUPjMij1w0r2Z1xAjGK70/91N1RPl8WSwrXR0nvvKbldH/ZrezxZAusupENeAhlu9+Lq0ldKUS0fwuMf5PoFQu5GONqMndDs05om7ppLwyL/yM+xJEvKgrDoii6X0mTfHMXxnhq6PVBYvE40qPYkVyd5vKHuXW9Fp9RLTZ2eEFC69g63j7dM1CDZZ22aqAr1hsQpOhnkMuBcJInEXJBH9M2pH79rdqfrXVQZFjotVNUehSMWMZC62sQTE8hahTyBnT/RWvicbWfbJz27XuO3wxctxpCCmJQ8vAeTJOBMLzNHqlrA2zVLvEazCTYods9XZMvU20UJLnIhnn4DREB7ca8bH6+U9l/EDi/f5Bc/nLWwRXdpt+UF2C1c9vUskYjmp8lNY6meavuVcsfMwIMG2gkcDxMUzuWdIjTio8Zy8rvbgudy0IuGIbXBRMrS8NUY6reAo2ObN55G0WwLgg6dLJVCF5Tz"
 }
