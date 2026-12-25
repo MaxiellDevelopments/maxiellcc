@@ -1,8 +1,8 @@
 {
- "version": "1.5",
- "notes": "Hile kaydı artık Numpad + ile başlar, tekrar basınca biter. Kayıt sürerken ekranda videoya girmeyen bir yazı görünür. Başlangıç ve bitiş sesleri daha belirgin.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.5.exe",
- "sha256": "64e75f818791330b571a67c65ebe703aeaa57358ffa48ab22f015c4040035143",
- "size": 1143296,
- "sig": "HAGav05Fv6UJritvaGkgsC7gQtXw6614/AAH0XPVl2b4OnANDHGQmm1qKSLKYhtvBa4gB7oA2zfZMIntvrDRV9MIr4F6OFkK4DNq8BMYM8Mab7f23EN1WNiIS2I0w39o7WFBLF84PTjvF4bxvxkLIz+3wFTQbVJ2NUJ61FcrumV7JJStMCgVw+GJrlAUTPY4H9qQCB8yY4ctnru+Dtw8Cf/3FIirYhfC8pULEeIG0eQjxPxX03m5tGHGGTuEGcQn44wqbatIEs3YWqhEItqF0lO8Xcnncd5iVAkti2dpcCrCZatQ3K7yMB4OWdeyvGOGkKsWxioAPjeb4CB7VYl5UEP8DxqgAsmnBDyzbzMQ0s78Rdc1sxpX9DD71FvzMp7pJgz6HW3ujuS1YMZf540MvqtQH+O11zLHgL0cRypOSjDv9Yo6hYgxdaccrVjCicpcQDml2P67GqSHGHKPh6oNln69qvpyjvlWuTQ9jVUwycLpJYB8Jej3m2raDher/0g+"
+ "version": "1.6",
+ "notes": "Numpad + tuşu artık iki ayrı yoldan dinleniyor, oyun kısayolu sustursa da çalışır. Kaydı bitirirken basışın bazen algılanmaması düzeltildi.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.6.exe",
+ "sha256": "efb5031cd5cf4f8ad5e2dc63b0e8bd166a9ae4a1c7b4b89a266d73e1d3fac6c4",
+ "size": 1144832,
+ "sig": "imdnMOYgTY8LFs9G2qmW1wmNKpgmu+QtQKnIxbkrxu0SonamvgE9aA7C4LcL45uVXchkxlOdB5FZxwgRmxp/As6q41pb6SzMZ+ZNr2p6a0+yP6IlyFaMCvpW/LcUGX1BY9F38yRKRA3THF1n0J/huqt/Mh6B6XNdWJ9IVo4MlhqA3DPCtIMSA2QahB/Y+quHIicbB3lnuW7XaAIuD2K5391YSRGslZtRBQ84TUkQgeGc4mo+vbbBhYwKfYUOeG4Xe0exAGZkIaTXX0OiZq8x/SCV8UBH3dYauYGVePVjmM5CSbO/R75F7mmPeps1zlt6nIAZqC3NAIlOhZfU3/L+jejerU/D0yiaaQA2D0cX8gYKA4KzU2SWf3FivXSsA0YDO68SminzfixKSdLNTnJaIVkl2URrSUR5OL2iMTtwj+/mdipno5t3OXr/y1BzC0RtPpK/TdFAVNLRzYeQIJYGpJmC1XPr4l6tWm1xSs9cTaPQAYk8j7I9jgaxq8q/uqVL"
 }
