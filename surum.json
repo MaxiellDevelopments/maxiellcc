@@ -1,8 +1,8 @@
 {
- "version": "1.3",
- "notes": "Knight Online bölümüne Hile Kaydı eklendi: son 90 saniyeyi Numpad + ile videoya çevirir, hazır ticket metni doldurur. Güncelleme düğmesi yeni depoya bağlandı.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL.exe",
- "sha256": "7c9f5b6c24440b02c00e7f06722a6a4cc02a337ba6c2b4c5414c368aabdaaf15",
- "size": 1129472,
- "sig": "eYc/06TFwjSZqcTozBbY38/0jY613CqIuFEHDksH8CBXYZGbgw7P1GIWfIMtd3VZnZu61wl/3KRBX6YnZV67h8IXRD2o8UDOjvMJMRdvt3DF6Rqjxl5FmlZFQKIwm40ziIfOdxW0OPYAa6q54Dn8DrZAy6v1wXxt2+qopO8S3stFMxsby5YJd9Jpb6Z4N7sKM9IXPWyTEma/IYYa4IQ976xbNhbuOIWCdJn+Wz9hiGH7fGf0Qy0cWYvaHw6B5rX5FopKVMaXZoClHi6srZS5v+QMnbTtwIUyM084SH4r+aWSAObHdYMFTWsoPZZx4j/lpi0hd55WUKAxoH7Wm3xZF2qiW/ou08tXhnXBDBCmvYpS0ROPJMeWXWl5T6AD7Htd8L20t3ZyrV797zvOC4rV8zQK5LRKE+CnADR5dc4WD7lxdRzIbKSiFo6tOm8StNCDelIavD/voz3U2Ph1WP7eZgUM56psYEwOiN4zv4ebGEXzmanobmfuDYu2qSI36ou6"
+ "version": "1.4",
+ "notes": "Güncellemeler artık kendiliğinden kurulur. Ayarlar'dan kapatabilirsin.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.4.exe",
+ "sha256": "73b2f132ddd77c7cb04e14f248975e9226bdfda3b5c19be58a8644c31379f935",
+ "size": 1130496,
+ "sig": "Y55cdzRf5syUDtSxBSahPbBjjS9ejkD244G3Twb5uAwx+CYV8qPJQ8cRt+ZlgHwWJuTbBwNc4ulB1Ng8X0t6In/4+gdAgGzWiR/3beYf4wohR6BqgSA7TJP+UabJ8OXTnF2tpg4fYJhuO9sbUKst4ko+xxdxBSzTMwV7d21D0BUUEL7IPiegq0Jn458cmhpwITFi9KTaExyOZCifZNntundbBes6dBWnjJudIFL3j2viUyZCOQ7NE2C8RL2oha/9GUvWPL53OzuBND5nai9muSj5n2Hc/aR+nra5GTavDLLeQlfLgTE4Ecl36//6rvcn+GN++tYjxHh174vz8u+KxEKjYXlum8RagEgaUyRVf6GMd6SZmsCcM0YSEAxodJTwOMW1elnQnmuAIw2vwPLIupYipjCwVW4hLrtR4D+rjYIIXUujA9RV/UKUeJNwu7m+Mnp+FPSwPj4FQ4DgjXwuDzOOrHKuXK69MwpRt1kqZd7MSh/5Q1k4hKvSd3hmzJmt"
 }
