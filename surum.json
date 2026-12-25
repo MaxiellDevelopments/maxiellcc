@@ -1,8 +1,8 @@
 {
- "version": "1.6",
- "notes": "Numpad + tuşu artık iki ayrı yoldan dinleniyor, oyun kısayolu sustursa da çalışır. Kaydı bitirirken basışın bazen algılanmaması düzeltildi.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.6.exe",
- "sha256": "efb5031cd5cf4f8ad5e2dc63b0e8bd166a9ae4a1c7b4b89a266d73e1d3fac6c4",
- "size": 1144832,
- "sig": "imdnMOYgTY8LFs9G2qmW1wmNKpgmu+QtQKnIxbkrxu0SonamvgE9aA7C4LcL45uVXchkxlOdB5FZxwgRmxp/As6q41pb6SzMZ+ZNr2p6a0+yP6IlyFaMCvpW/LcUGX1BY9F38yRKRA3THF1n0J/huqt/Mh6B6XNdWJ9IVo4MlhqA3DPCtIMSA2QahB/Y+quHIicbB3lnuW7XaAIuD2K5391YSRGslZtRBQ84TUkQgeGc4mo+vbbBhYwKfYUOeG4Xe0exAGZkIaTXX0OiZq8x/SCV8UBH3dYauYGVePVjmM5CSbO/R75F7mmPeps1zlt6nIAZqC3NAIlOhZfU3/L+jejerU/D0yiaaQA2D0cX8gYKA4KzU2SWf3FivXSsA0YDO68SminzfixKSdLNTnJaIVkl2URrSUR5OL2iMTtwj+/mdipno5t3OXr/y1BzC0RtPpK/TdFAVNLRzYeQIJYGpJmC1XPr4l6tWm1xSs9cTaPQAYk8j7I9jgaxq8q/uqVL"
+ "version": "1.7",
+ "notes": "Oyun yönetici olarak açıkken kayıt tuşunun çalışmaması çözüldü. Knight Online sayfasındaki \"Tuşa izin ver\" düğmesine bir kez basman yeterli.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.7.exe",
+ "sha256": "9a7ba3734d7b2c45f68da741985a79fcbc774af4968cf458c0fed7507fbf662f",
+ "size": 1528832,
+ "sig": "ZTk1pAQy0TKPZnGTOw9a+KGyynwz3gzQlI3uVKMVPTXb3sMbnpnhBgMcFwLSmaEc3dwvXwa83WiGgYSgt0qiXRbqyM32zDZbCN1BYnXfwKPsecj0mcfKy0A8ni/2UGiAile6USAqx93GDdnfHIgnp3fhnsVMRCI5M4l0L6bqACWEG8EoisfEEshpMvL4OGsRe7ceN8kFRKW2/BpfOgzkEC1bxYyigZLyVzNVI2ZeEmx1vh+q9LMGvsCinilXb+ZBjSr4/er/wXYfzyDkA/9NjmfIKbuKJI84kEwNjeCVksB5jpAQ6SG7DxhOvIvQVOF5K7FFfBNMX1HZyBRBk8j6xX3xB8vTMaiArIbsMfiukzETqY0lUC0Ydak9Lrkm5kIAnCOCSl8TuEEV4k/fhy0dosYKdfdmwSnBV/1FZUpZLtHuB5/PRJQJKGYOwYLRjEHRuhudZ99O2vOmOG7qfu0vhuMjLL0ekETp06gyOX5uSQw1I7LDTrdMmwBs64GJuDe3"
 }
