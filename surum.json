@@ -1,8 +1,8 @@
 {
- "version": "2.0.2",
- "notes": "Sürüm adı 1.9.2. Otomatik günlük yedek ve geri yükleme, düzenlenebilir ana sayfa, küçük Spotify şeridi, koyu tarih ve saat kutuları, Hile Kaydı'nda video kesme ve ticket durumu.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_2.0.2.exe",
- "sha256": "e238c7e7bb3d6c5a795da117bd4dc554788199590c12f16706a026faaf5399ed",
- "size": 1610752,
- "sig": "LhjnqM8QSvRY55y/D8++YDF2pIOmHDksfbFHWFF0tBHGktn/TmsegYnXAEdwO4Ntp01GwgsfAwQgmRPqGW95sdFT004DMRoO3ol5Ropgh/rytAUvwakai6mSy70IQTgPjOXteMmRw4IH0rxRuyqScJPE4AysGye9/upk48U3djjszMtdhgcc4KuoBNl0dbxAeWoi7XibDxFK3sBANep7HUvvyRctDa648IDVhW951cC/kYFSCfcQz7j8y4ItOzXD/gDRnddGG6D6qqQBsbq3J3jSIBhW8N8j8jKU7bE9WuVE+5aV80Z+LT0+GuEXvBusEVRUKEjlSGHipbuGunsHTnZavGjzPXqGolHM5u5w8WomLyZtOu8MVPjx9QC5eVHqJXD0lawobdJh4lu25zN9HNFtDSX4jgQ7k20vEbwO4NjwcpcvJb4oVnBVgoOLgzDUweQun9Yspm+Enq6LG47hFyn9IpogQXTTg44eLgS10OaMDuaZazgNp+s9NUIAZLOd"
+ "version": "1.9.3",
+ "notes": "Knight Online sekmeleri (Karakter, Genie, Pazar, GB), su takibi ve dolan vücut, Dizi ve Film bölümü, proje kategorileri, yeni arka plan renkleri, SS için yuvarlak imleç.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.3.exe",
+ "sha256": "0831cb1d4d3717afbf63398b0f81229297784d11268ff8eec6d63b631875669e",
+ "size": 1695232,
+ "sig": "QYxqfFPFzW2gswbIN6hL7fMYbB+y9CxyKs6mwHXmDKBRgqcVdLQZomuEOPAimg6yus26gXgdppNVPtMtiUs1OV5S+MIufM+kMz+xcBzbCkbMIM8J+Y7QGsWpJTfSzkw73M9OkAkh9ESuafw48TmIQuqivhjuvFQO8sm3W5Lq6sVE+vVxRtrlpFWYMM961zOsczGJk740oLTK+bzSVfUx+mfEL5P+k3b+Kky8wPZEeWuWNnEgx9RBTUNtbKY1kIdQirdeMMHCLaXXgZwiVL7+1+GHp73yS42zz96ZkNsCr/xshf2bTjAtF8bwsDTozyWMR4e60mc9Zdz3SppdjlZjKp5SElI/8TSkvlI+Xe5PEzPmGF6LhU7LGKra5BtWJWqL3029+y76OkhrI5sV9QSjoqQYLF+9DXiLXiuxJ70n4EIaLhCGhEZWabF7Ikr8UVK/tiD4pd3RmB68h3Pikkn7xbPK/iiwd/G0hZ/01+JS4+LZRmShiLPJc6alyKIB9G2F"
 }
