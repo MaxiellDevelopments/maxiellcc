@@ -1,8 +1,8 @@
 {
- "version": "1.7",
- "notes": "Oyun yönetici olarak açıkken kayıt tuşunun çalışmaması çözüldü. Knight Online sayfasındaki \"Tuşa izin ver\" düğmesine bir kez basman yeterli.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.7.exe",
- "sha256": "9a7ba3734d7b2c45f68da741985a79fcbc774af4968cf458c0fed7507fbf662f",
- "size": 1528832,
- "sig": "ZTk1pAQy0TKPZnGTOw9a+KGyynwz3gzQlI3uVKMVPTXb3sMbnpnhBgMcFwLSmaEc3dwvXwa83WiGgYSgt0qiXRbqyM32zDZbCN1BYnXfwKPsecj0mcfKy0A8ni/2UGiAile6USAqx93GDdnfHIgnp3fhnsVMRCI5M4l0L6bqACWEG8EoisfEEshpMvL4OGsRe7ceN8kFRKW2/BpfOgzkEC1bxYyigZLyVzNVI2ZeEmx1vh+q9LMGvsCinilXb+ZBjSr4/er/wXYfzyDkA/9NjmfIKbuKJI84kEwNjeCVksB5jpAQ6SG7DxhOvIvQVOF5K7FFfBNMX1HZyBRBk8j6xX3xB8vTMaiArIbsMfiukzETqY0lUC0Ydak9Lrkm5kIAnCOCSl8TuEEV4k/fhy0dosYKdfdmwSnBV/1FZUpZLtHuB5/PRJQJKGYOwYLRjEHRuhudZ99O2vOmOG7qfu0vhuMjLL0ekETp06gyOX5uSQw1I7LDTrdMmwBs64GJuDe3"
+ "version": "1.8",
+ "notes": "Kayıt başlangıç ve bitiş sesleri daha kısık ve yumuşak.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.8.exe",
+ "sha256": "818d38c2cbf496e1d4f55e5b20d004a6465a5632f403747ac3a49ab2a30b8482",
+ "size": 1528320,
+ "sig": "GqOtxT6gFEKiJrId6NvxWQNBUJjRbkGMUXu7nCf9QAzflQkVV5K5XiuMsKddzLyTG4sXXrnY3u3piNWyz1qeebNp722feChiXrKTgU4E/b0ljM8anDfMhcFowmmUIS58QyVdyy9PYfUyMPmG9ioN3Sh6jCjyj+bmxScDGSCpEq1Cd8/YInwdanhfQv1RaMcSoo8s0aYPhRDQMTyAWAcUDNKDNBMmttrlS7BNgLaSsolDQK/hLF9JemkBExhcWMWWeWKi7KM4wvrzp487C/9Z5LVV/OhXiqhtuw/Eg+8GqEXj569iAP0OafTNshiSTSdU1pNBd8n3Auh5SBVlfeupBuYts7DPpqTN/+ImTQqmDOD4P7DpXkZJ7XsjtSNPFbc0VdytyOiQ5qRkmzEDbR1KsDwvOlntS+5yY97TRoHM6VzAJ14RtwSr5uwfbqIx4fSV3tAHDh9n2yN2CHXnxHTqzKN3bB2Lx9gDMNkAz9MGC8DWd0vdBPfjiOZxVtE1wY8j"
 }
