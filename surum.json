@@ -1,8 +1,8 @@
 {
- "version": "1.9.5",
- "notes": "Hatırlatıcı bölümünde programdaki bütün hatırlatıcılar tek listede: su, önemli günler, Genie, uyku, ilaç, spor, protein ve kendi eklediklerin. Her birinde aç/kapat düğmesi, üstte hepsini susturan ana düğme.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.5.exe",
- "sha256": "be4c855776320b6871af40b99e8b8330e90e4a7edc4f5ec27ac70d2fd391d11f",
+ "version": "1.9.6",
+ "notes": "Hatırlatıcı bölümünde uyku, ilaç, spor, protein, su, önemli günler ve Genie satırına bir kez basınca ilgili sayfa açılır.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.6.exe",
+ "sha256": "2d1c649e8ac69e941f53cd1be9c062d1144d6dcb84666794e27ddfb78301657d",
  "size": 1769984,
- "sig": "K5au7X31amxzDetfNKDzPk7o0XmokKBPwHJ9agZDuVfkYDhCE0y38LjeZijReBAyTOnJhxi1qNm2EeTEGXGvC5codcdTEbk15HLM8qSA44fPQpBHGezBuZ7Vp7tYaLhs8u7WrG7JpFde/5P6Jqo7ueGaUUFh6+hLpobcAOja97SlnUSFVLFfmfo0mrWP/1oCbluqUaqUAYEkrSnTs4J0NyIs6qQK9OWxrO4nNvFxLE4pcM2naWYsyKI+2imohNYoDCTGwDYOj1oAjx6J2bOqJBIA7pyMijSV9G6lhnKllHYT5IHAuzoyWh1qgWQ9D3fI8+KbxoNKEhASohqraZCYCmWuqjuNGEgvGkMdlS/vuLHZ0FkhIS+TIYp1r5hJyxdls+HRJH9iLT0FZHF2/md3U8mYDf9vhZXfopjBilr6jGqx6ByMG607CELCfsL/3nrBq/6fegZB2gjwsxMBVWgcTCGxLhoUP0cVcknZDzvb67ygvYOiUKFqXiFQCOeMplIG"
+ "sig": "alRbt2NIqA7fDRkI2z0FzXOrEyyhjvE72Bkctuq5kxvyhQm52NfMsYt1vrlxb1SucxK2EfinRiagAASSEdkRDw9EvDrgYlWsM+Y6Q+LRBelGZy+CpWPeWvxXc11qV84nNkomXFl8BfK3KKVO5dHueNJkAErVm+aiqLheZDJV3AlOrTWJjFx3qu1SVope08318n2KlJvccD0tEVVCVNrvf+2m86ni4Cck9764G6vQcvhI3P4vFbZFP2QtJkJ0D7QG0KVoO7BrEesv4rwEoPIuD7mk9gtsUv0K6LywaliXA1UeWQyU5NiGlavygCFWFLUxD9cwbhJkGuTlKV+00+4SJHDvRq1Glg9Zij6C4gQOsNi22SbpYTd9KU1Ihd3+W1dwED3MRZZbvzMQP1X4K5o0tCTWIdEwZ0Wuvi1WoI6flDGfzPUSzEjnbXaNtcPz9gRRaDMokUuXTBdyv++6JWlgRapEzFz0LjM7K9mNQ8NAYOaasLU1/m8Qt8qaTj5TUAYE"
 }
