@@ -1,8 +1,8 @@
 {
- "version": "1.9.6",
- "notes": "Hatırlatıcı bölümünde uyku, ilaç, spor, protein, su, önemli günler ve Genie satırına bir kez basınca ilgili sayfa açılır.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.6.exe",
- "sha256": "2d1c649e8ac69e941f53cd1be9c062d1144d6dcb84666794e27ddfb78301657d",
- "size": 1769984,
- "sig": "alRbt2NIqA7fDRkI2z0FzXOrEyyhjvE72Bkctuq5kxvyhQm52NfMsYt1vrlxb1SucxK2EfinRiagAASSEdkRDw9EvDrgYlWsM+Y6Q+LRBelGZy+CpWPeWvxXc11qV84nNkomXFl8BfK3KKVO5dHueNJkAErVm+aiqLheZDJV3AlOrTWJjFx3qu1SVope08318n2KlJvccD0tEVVCVNrvf+2m86ni4Cck9764G6vQcvhI3P4vFbZFP2QtJkJ0D7QG0KVoO7BrEesv4rwEoPIuD7mk9gtsUv0K6LywaliXA1UeWQyU5NiGlavygCFWFLUxD9cwbhJkGuTlKV+00+4SJHDvRq1Glg9Zij6C4gQOsNi22SbpYTd9KU1Ihd3+W1dwED3MRZZbvzMQP1X4K5o0tCTWIdEwZ0Wuvi1WoI6flDGfzPUSzEjnbXaNtcPz9gRRaDMokUuXTBdyv++6JWlgRapEzFz0LjM7K9mNQ8NAYOaasLU1/m8Qt8qaTj5TUAYE"
+ "version": "1.9.7",
+ "notes": "Pazar yenilendi: Sattım, Aldım ve İstek ayrı sekmelerde. Item bir kez yazılır, fiyatı sonradan güncellenir, aradaki fark yeşil ya da kırmızı yazar.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.7.exe",
+ "sha256": "bd836f3ac9db03cc1cee5a71779b80f9a3577fdd38741471141280e59dd0d290",
+ "size": 1778176,
+ "sig": "ffaVph9Y0+Ky99asVJRlR+XM9miGEt/xt2XtT5xHqoh8nEEin7CYfk66vvVsgZp0VnhidmqY0CV7chmqtCdz0igD9QcR0umj54+o5UN51H0pIk4t524b2h4s9vyq9XrmJE9mg/IOMclUpBYafw18OU8kWGB7UjMJ8MerzveTmM/l05H0Ysae3sKA6PYx3IKp51wT/16WeHY2iduuCDM35vrn8mfgfircRduxrsHHAtGnVcqRWF16IHo/ks55WmzYVNgeH2NPbW/wF7YDPHwg5UNnIaz8kg33U9FjQ284t04kcCyxKHYfwOno1ZGasDfJlLUJq4CIHtGuNVxQ/EKV3YW6Gn0B5gOvykM/NPSQoEeN2yFSLHNTpgPujg7UNZesH4amPfc9nKO1fFZ/FdkQCoA10m/bfNykwdrBsJ/jIKcugmCQ1+pRDcNd3qG/mu8WN3RPglfYoOs1ryrFHwupngKTlB0GrEXkb501QzmsGGTMiY610ixmiZnJcGYo8Rri"
 }
