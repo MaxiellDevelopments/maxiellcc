@@ -1,8 +1,8 @@
 {
- "version": "1.9.7",
- "notes": "Pazar yenilendi: Sattım, Aldım ve İstek ayrı sekmelerde. Item bir kez yazılır, fiyatı sonradan güncellenir, aradaki fark yeşil ya da kırmızı yazar.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.7.exe",
- "sha256": "bd836f3ac9db03cc1cee5a71779b80f9a3577fdd38741471141280e59dd0d290",
- "size": 1778176,
- "sig": "ffaVph9Y0+Ky99asVJRlR+XM9miGEt/xt2XtT5xHqoh8nEEin7CYfk66vvVsgZp0VnhidmqY0CV7chmqtCdz0igD9QcR0umj54+o5UN51H0pIk4t524b2h4s9vyq9XrmJE9mg/IOMclUpBYafw18OU8kWGB7UjMJ8MerzveTmM/l05H0Ysae3sKA6PYx3IKp51wT/16WeHY2iduuCDM35vrn8mfgfircRduxrsHHAtGnVcqRWF16IHo/ks55WmzYVNgeH2NPbW/wF7YDPHwg5UNnIaz8kg33U9FjQ284t04kcCyxKHYfwOno1ZGasDfJlLUJq4CIHtGuNVxQ/EKV3YW6Gn0B5gOvykM/NPSQoEeN2yFSLHNTpgPujg7UNZesH4amPfc9nKO1fFZ/FdkQCoA10m/bfNykwdrBsJ/jIKcugmCQ1+pRDcNd3qG/mu8WN3RPglfYoOs1ryrFHwupngKTlB0GrEXkb501QzmsGGTMiY610ixmiZnJcGYo8Rri"
+ "version": "1.9.8",
+ "notes": "Yeni Market bölümü: Alacaklarım ve Karşılaştır. PC Sağlık içinde PC Toplama: güncel fiyatlar, uyum kontrolü ve darboğaz tahmini.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.8.exe",
+ "sha256": "f1c80b8afd22a264247e4f6a97542230c86476885474c660fd55fda92e225018",
+ "size": 1874432,
+ "sig": "Bnq4PGdySgHOEFZbNlBrr4g4EzQUrfwUwPZakg7G3gHAAw5I0jPm8ziSNI5DDQkPrK7q28MsVeac38fhYVC2TIu54jTB8AjpmHw8SPXhqbFaX/LtRJoXalWSK0SiHZbv5dFULX5YU3PkaX8U3Z92LEHlvTyLrSg63MFOfdbkAzvdTMaw//AC0QW8OsN5H9A4D7oo04jQ3mEdi7bGswybEW984xPtliS38+Ej38YPHA+GJAYGUS/0XaGc/z0AOjFQuGEra8m/+/ICgnJNQWW8zQTHPRMlA/jRBtZrA9BcRUdZZEPHUZ4ZwEQn+0+/E/OU+GR1zE0AimXIEnZVefW4nyxRkyyIQzdX0+VKXp9m3cOYmOWxazV3sHVbvFKsPoC4hv4AuZ6k4pVPWW22ZcFXV++gl+FTr0UHOhIv8+o0xAWbDuwNLLiY5vV9Y7+DHLlSR/mTq+6M8ydHZIZyeEFx5sjLgiVaIpZJrk4FtFdPZitUDx7qmVj+0t8wcxx++wv4"
 }
