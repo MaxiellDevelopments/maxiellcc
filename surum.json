@@ -1,8 +1,8 @@
 {
- "version": "1.9.8",
- "notes": "Yeni Market bölümü: Alacaklarım ve Karşılaştır. PC Sağlık içinde PC Toplama: güncel fiyatlar, uyum kontrolü ve darboğaz tahmini.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.8.exe",
- "sha256": "f1c80b8afd22a264247e4f6a97542230c86476885474c660fd55fda92e225018",
- "size": 1874432,
- "sig": "Bnq4PGdySgHOEFZbNlBrr4g4EzQUrfwUwPZakg7G3gHAAw5I0jPm8ziSNI5DDQkPrK7q28MsVeac38fhYVC2TIu54jTB8AjpmHw8SPXhqbFaX/LtRJoXalWSK0SiHZbv5dFULX5YU3PkaX8U3Z92LEHlvTyLrSg63MFOfdbkAzvdTMaw//AC0QW8OsN5H9A4D7oo04jQ3mEdi7bGswybEW984xPtliS38+Ej38YPHA+GJAYGUS/0XaGc/z0AOjFQuGEra8m/+/ICgnJNQWW8zQTHPRMlA/jRBtZrA9BcRUdZZEPHUZ4ZwEQn+0+/E/OU+GR1zE0AimXIEnZVefW4nyxRkyyIQzdX0+VKXp9m3cOYmOWxazV3sHVbvFKsPoC4hv4AuZ6k4pVPWW22ZcFXV++gl+FTr0UHOhIv8+o0xAWbDuwNLLiY5vV9Y7+DHLlSR/mTq+6M8ydHZIZyeEFx5sjLgiVaIpZJrk4FtFdPZitUDx7qmVj+0t8wcxx++wv4"
+ "version": "1.9.9",
+ "notes": "Pazar: kategoriler, item artısı, hızlı bulma ve kâr/zarar gösteren Geçmiş. Hile Kaydı: takılsa bile videonun sonu kaybolmaz.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.9.exe",
+ "sha256": "c6437c9cd088a752a5e8be383276a80886357271164506630ebbecb63a2a7a02",
+ "size": 1906176,
+ "sig": "RS202UoW9GguxM8QLXwvr+mMvCfbFxCDtwLLvu6hqF9xiWvS/lZunP47xFnjJXMXb1CZj+yrpGtgUYViK5u1j0RjzPitaQhXoXyLmWZxJmdFVJkODLntpfAk7wK7MNy4gwtfSSStlTUpQpVEyHgYZAO4co5xMCjpqwGXbScCl0oZ0e/qqV5rzCOQBswPYtyLFrRE+PQSVxau/MXGbc1k2ebZmEkwDAmjuBX0imuMdSjQFs7WczsPRHqpq1O+cs0HvIwh4DQAK+KBjV2faPMbYu1tFoObRG3EoMLEX+rWAFqVtoHtP6VKlE/A4ziDDgVPhgDpsLU1Y8KtT1KWwkztqTFU46NvdnJiQSasqbz0JathuQvZ8MQ6Aj0Cufp+SRZkuSMh4NlAWxAs7Wpy1T/ow3z0YFX2oUqiH0VrhaHawfNQrFrv9elJ2x9POIjP8clSHff74jXrEdgrSlI7JMBaI4MDS+8Y3LF+SWSQTLQl1+HjplppCWzKYqB+h7Hb73uJ"
 }
