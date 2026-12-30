@@ -1,8 +1,8 @@
 {
- "version": "1.9.11",
- "notes": "Print Screen oyunda da çalışır, SS üzerine çizim ve yazı, SS'lerim bölümü. Pazar: Güncel Fiyatlar ve daha geniş not alanı.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.11.exe",
- "sha256": "6f2f6a534a8de1aa563454c3eec2859a28a6d4af71d54b95d4f2478fda5d8eb2",
- "size": 1953792,
- "sig": "KpBd3T1HcD+bqLJbq3EiCwlCrWnsqCKyfudzxU8YrfX+PhW9sGahBnLKqUuDCjaxOJcCmTpfDAijAmEcFFzb1Qxew2G8/z8F1boTchYJ2LGZaRoC0nQ2zdf6zms82yjUesOaXPNYarPdTDmJVgFOmV6Wf0KaAh3ceCl4vx3IwFv+ljYNbALK0ZVc71aW8vRVrX5Ag3yR/77/Gaw+6kzHHtUi2VjNqCOhq55GIqrQgGCRuILc3fxmNX9mgMKzQz7Ah9Ls4uPRy06ZXgprAS5WI/5s6AsWZh7DBsqaPKmwNyq1HQufwBmHar/612pQHCYIidFr0jT0clCr7bYZh2S36WUuzuOvEnGKivimzKfwUkT9oQE6Tvf+2nDCM4j+PkW+y/mBqDmcnKn+Us1v6mXKXqvpSpEz0z//JWbDnApk1TBNCD+TayEYcREdyTWCSTZZ36B0zzxJZKx0TJOZC8r7o1otpPM4IwZCfmCVZUD3C+BP0IbTSx2pq3toR8kb6m8y"
+ "version": "1.9.12",
+ "notes": "Dizi ve film bilgileri oyun açıkken de gelir. Oyun içi Print Screen izni oyun açıkken de kurulur.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.12.exe",
+ "sha256": "a3b787d29b2a7b322adbff5529cbbdeb25aaeb85ad8610e95b54c1d50ba6da14",
+ "size": 1955328,
+ "sig": "F5asBUxgzaUqa3nzvV7UnIsKaAqjbIGvgfh8Gbh+/dQI0vsqVxbsKXzr+bDgCsre7tjQzQMFzCSCmUHotPifrQvcTKi4dYIfQ2qFsRbueTDsO5LaKfATJGEitvp6qDRnv47DXe3t0GU0UWittgTW58Awv72nzsq0UUJfz4uqNKMIOkQ1lEy5+IlnFWFZAj9up3xSfSOMH/Q3F99d2xMoqEaTVEXZgAGiDntrju1aIck3nLxtg9ejU6t6f7ejZ6m4MHUIYcwn+4mXtWecxYA8HrdRuraq5cuByhDd5sIrri8zOEhKk0l97YFC7NNqkNLjZdGA0aPxNHMiDOu09GhphIgok5XCDBEYCILh6LvM+z3k7v1lpf+tjpJzuLWTG70Yn8c3TLXW4IDsUJj36r+nOsKPPotNn3XODAVyS3bnUifmwr/JHfqyUItce6PKN5khiAq0VE7pS+6qxHSBjtkfduVLwOdztvErAqtifx0hNswoL4AuiyBH3Zk4rznLAsQI"
 }
