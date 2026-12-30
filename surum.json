@@ -1,8 +1,8 @@
 {
- "version": "1.9.10",
- "notes": "Pazar: yeni kategoriler, bütün Knight Online itemlerinin adı ve görseli, yazdığın itemi kendiliğinden tanıma.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.10.exe",
- "sha256": "b566a2f78804c636c2757d127a4eb4b248db4210a4bcaea18c6b6c69c0e3bc30",
- "size": 1927168,
- "sig": "Q8rGlQCgxSPcGx0r6Pd25s8vpSj+W1b/54lvkxpj5P5Il7odfBHs8eVx5Hk+hCMLxBKlWt6QtICcqk0wlOodGoLm5Lfa8h3eZfuqd6GAF4RBV7GrJljfAaPHqj79luvR3htm2ThBlHrnwpqwQPGBKrb+rsKjYMTZT4h9GyE4YSacx+i3PVFmZ+t6ZMfPP6JXxbvbAr7Du/oR50MBChOkqKSzvs0/0H6l/GzP3nTIDAmPed8jRZvpUPOVXU4b5yOhiEKbg4h2WMNpSPOtsDeM57UIRR6Um4Ttx6pHCfJ+tVPB03DU1Alvx8e4HKX0PMNrLVN4+cdjn/U1fs1a29rTQjdj8hUWQQ8kah/c51jIlw7yCybz/1iRPXfcIAYNm5FWmX/V/6p00VJQfwvzqnci8q/pY1juA29yI4OGbFlTkyhwMIM5EcKg6qI5ijmzSfyNEcwAjriafKtpzwNAMErbper3WtVX36fA4gWxv6vTUAGwFug/bQ/e4gE6K0I7XDV4"
+ "version": "1.9.11",
+ "notes": "Print Screen oyunda da çalışır, SS üzerine çizim ve yazı, SS'lerim bölümü. Pazar: Güncel Fiyatlar ve daha geniş not alanı.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.11.exe",
+ "sha256": "6f2f6a534a8de1aa563454c3eec2859a28a6d4af71d54b95d4f2478fda5d8eb2",
+ "size": 1953792,
+ "sig": "KpBd3T1HcD+bqLJbq3EiCwlCrWnsqCKyfudzxU8YrfX+PhW9sGahBnLKqUuDCjaxOJcCmTpfDAijAmEcFFzb1Qxew2G8/z8F1boTchYJ2LGZaRoC0nQ2zdf6zms82yjUesOaXPNYarPdTDmJVgFOmV6Wf0KaAh3ceCl4vx3IwFv+ljYNbALK0ZVc71aW8vRVrX5Ag3yR/77/Gaw+6kzHHtUi2VjNqCOhq55GIqrQgGCRuILc3fxmNX9mgMKzQz7Ah9Ls4uPRy06ZXgprAS5WI/5s6AsWZh7DBsqaPKmwNyq1HQufwBmHar/612pQHCYIidFr0jT0clCr7bYZh2S36WUuzuOvEnGKivimzKfwUkT9oQE6Tvf+2nDCM4j+PkW+y/mBqDmcnKn+Us1v6mXKXqvpSpEz0z//JWbDnApk1TBNCD+TayEYcREdyTWCSTZZ36B0zzxJZKx0TJOZC8r7o1otpPM4IwZCfmCVZUD3C+BP0IbTSx2pq3toR8kb6m8y"
 }
