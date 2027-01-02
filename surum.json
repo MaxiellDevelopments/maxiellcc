@@ -1,8 +1,8 @@
 {
- "version": "1.9.13",
- "notes": "Telefonla eşitleme eklendi (Ayarlar > Telefonla eşitleme). Yapılacaklar, önemli günler, sağlık, su, GB geçmişi ve pazar kayıtları telefonla aynı kalır. Telefondan bilgisayarı kapatma komutu gönderilebilir.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.13.exe",
- "sha256": "6e324a392ec1ee537e8bdd2177c51e71ce13b9be43d885b497ca4f905aaf094e",
- "size": 1956352,
- "sig": "GaM2P9MZETLAv0Hxkr7qJMfP+9vZ707h7s0ZuU0x71nca3/ySYuvbfL5x3X2FpL8+I84IkZGqyOyptIzyHhM12TA4klYBgiGNU+sFnfbdzAUMKV1H3HTyon5RnQOGnUeFWmMgTlYp+Ar7dyssmJeCbLVT8rUEPgCVd0A1zafrpfKE41ulGBQBk+LeMsV6c/VNqwhUAIdWs21Wyc7Bfdqy9Mcwjkh1QqGEMWsdskPsYp/nUZpnjYgB+XKxuH8/Q/Q0B/E95iUM67KHca+z4psiYGTcmzhK9fyEaWXBlsX/NL2gOk9hIK9IdV4X0O/W8g92ZHQ52Fm9sawTH/GLMr7SwU62pYt0Tmu/j7n2333l6L6yerM9bIPcn4ASp4I3lm7TBgtV0RthtNYNpK9M91YMjoGGolxkZ3laZt0euHW7vHAvkcAn+Mg91ULyIu8L/4KXgvZ+0TGVVURjaoSmxSgnc0g2FcWniTt8ebkqCxubpo+7EzpXjuIceYL0XdtJlD3"
+ "version": "1.9.14",
+ "notes": "Telefon uygulaması artık PC'deki tüm bölümleri gösterir. Dizi ve film, market listesi, antrenmanlar, hatırlatıcılar ve ölçüler telefonla aynı kalır. Telefondan SS alma, ekran kaydı, makro, PC kapatma, hile kaydı ve proje yedeği başlatılabilir.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.14.exe",
+ "sha256": "f53b9515a4fc2a062a2e2bcea6c8fb964b856df47c54f1bbc618e1b7f33370a9",
+ "size": 1979392,
+ "sig": "fBIQM2Ipjgp0CnkccphiPSOGSXpnMRVWjynd/ygXquuNx/7ZxY0FP7DNjOwa4fcldTLUUkGPFa1EMX/B3x6/7IMMZXITdSFOG0G8B12NJkN1HRquO9XL4E0bqCs38W4uPRMci6oaX77rKG7PQuYrPEmIsHUr0jsHmK+hxXh1cisyrXkpuz1gqWm3s+wZMydKa6k9lY5IW/J1+XC6uvCHbCk6UoL5VwpHvfuEjn7d/EbaNfvqXKutcfHnVNBT4fYJvkzrk7DZ73YGHP8PL7Y8sgyKod6obQSGehDnDH6yA6PXg8WDTBRSK5oxrG+PoBPu5x6VtlRB21I1wMuPRj9w0YGOZfljPknHVVEnyNWEjyBq7nt1F9QBvZD1+opFz715dhho3ercU626EYooLad0Gxf4BWqiPh15Tw06o+wG/TOBqaCZqXcrMyuGGN8HAtGau2OAbb/zLUzT4W2tFzDV1A9N7sRz+0FFWnutxWBIYFYc1/QZ+W+DHylKhOcV9vTI"
 }
