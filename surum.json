@@ -1,8 +1,8 @@
 {
- "version": "1.9.12",
- "notes": "Dizi ve film bilgileri oyun açıkken de gelir. Oyun içi Print Screen izni oyun açıkken de kurulur.",
- "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.12.exe",
- "sha256": "a3b787d29b2a7b322adbff5529cbbdeb25aaeb85ad8610e95b54c1d50ba6da14",
- "size": 1955328,
- "sig": "F5asBUxgzaUqa3nzvV7UnIsKaAqjbIGvgfh8Gbh+/dQI0vsqVxbsKXzr+bDgCsre7tjQzQMFzCSCmUHotPifrQvcTKi4dYIfQ2qFsRbueTDsO5LaKfATJGEitvp6qDRnv47DXe3t0GU0UWittgTW58Awv72nzsq0UUJfz4uqNKMIOkQ1lEy5+IlnFWFZAj9up3xSfSOMH/Q3F99d2xMoqEaTVEXZgAGiDntrju1aIck3nLxtg9ejU6t6f7ejZ6m4MHUIYcwn+4mXtWecxYA8HrdRuraq5cuByhDd5sIrri8zOEhKk0l97YFC7NNqkNLjZdGA0aPxNHMiDOu09GhphIgok5XCDBEYCILh6LvM+z3k7v1lpf+tjpJzuLWTG70Yn8c3TLXW4IDsUJj36r+nOsKPPotNn3XODAVyS3bnUifmwr/JHfqyUItce6PKN5khiAq0VE7pS+6qxHSBjtkfduVLwOdztvErAqtifx0hNswoL4AuiyBH3Zk4rznLAsQI"
+ "version": "1.9.13",
+ "notes": "Telefonla eşitleme eklendi (Ayarlar > Telefonla eşitleme). Yapılacaklar, önemli günler, sağlık, su, GB geçmişi ve pazar kayıtları telefonla aynı kalır. Telefondan bilgisayarı kapatma komutu gönderilebilir.",
+ "url": "https://raw.githubusercontent.com/MaxiellDevelopments/maxiellcc/main/MAXIELL_1.9.13.exe",
+ "sha256": "6e324a392ec1ee537e8bdd2177c51e71ce13b9be43d885b497ca4f905aaf094e",
+ "size": 1956352,
+ "sig": "GaM2P9MZETLAv0Hxkr7qJMfP+9vZ707h7s0ZuU0x71nca3/ySYuvbfL5x3X2FpL8+I84IkZGqyOyptIzyHhM12TA4klYBgiGNU+sFnfbdzAUMKV1H3HTyon5RnQOGnUeFWmMgTlYp+Ar7dyssmJeCbLVT8rUEPgCVd0A1zafrpfKE41ulGBQBk+LeMsV6c/VNqwhUAIdWs21Wyc7Bfdqy9Mcwjkh1QqGEMWsdskPsYp/nUZpnjYgB+XKxuH8/Q/Q0B/E95iUM67KHca+z4psiYGTcmzhK9fyEaWXBlsX/NL2gOk9hIK9IdV4X0O/W8g92ZHQ52Fm9sawTH/GLMr7SwU62pYt0Tmu/j7n2333l6L6yerM9bIPcn4ASp4I3lm7TBgtV0RthtNYNpK9M91YMjoGGolxkZ3laZt0euHW7vHAvkcAn+Mg91ULyIu8L/4KXgvZ+0TGVVURjaoSmxSgnc0g2FcWniTt8ebkqCxubpo+7EzpXjuIceYL0XdtJlD3"
 }
